@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment variables
+.env
+.env.*
+
+# Vercel
+.vercel/
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
+
+# Unused stray local image
+997667b0-2739-443a-b3f5-731c0d546f71.png

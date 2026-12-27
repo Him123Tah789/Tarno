@@ -1,0 +1,289 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+  }
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(57, 137, 217, 0.28);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(57, 137, 217, 0.5);
+}
+
+/* Lightweight aviation animations */
+@keyframes flyAcross {
+  0% {
+    transform: translate(-120%, 14px) rotate(-6deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: 1;
+  }
+  88% {
+    opacity: 1;
+  }
+  100% {
+    transform: translate(120vw, -22px) rotate(-4deg);
+    opacity: 0;
+  }
+}
+
+@keyframes cloudDrift {
+  0% {
+    transform: translateX(-18px);
+  }
+  50% {
+    transform: translateX(18px);
+  }
+  100% {
+    transform: translateX(-18px);
+  }
+}
+
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulseSoft {
+  0%,
+  100% {
+    opacity: 0.65;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.04);
+  }
+}
+
+@keyframes floatGentle {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-fly-across {
+  animation: flyAcross 18s linear infinite;
+}
+
+.animate-cloud-drift {
+  animation: cloudDrift 10s ease-in-out infinite;
+}
+
+.animate-cloud-drift-slow {
+  animation: cloudDrift 16s ease-in-out infinite reverse;
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-pulse-soft {
+  animation: pulseSoft 4s ease-in-out infinite;
+}
+
+.animate-float-gentle {
+  animation: floatGentle 5s ease-in-out infinite;
+}
+
+/* Custom range slider for Goals */
+input[type='range'].sky-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 8px;
+  border-radius: 9999px;
+  outline: none;
+}
+
+input[type='range'].sky-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: #3989d9;
+  border: 3px solid #ffffff;
+  box-shadow: 0 2px 6px rgba(16, 29, 50, 0.25);
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+input[type='range'].sky-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+}
+
+input[type='range'].sky-slider::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: #3989d9;
+  border: 3px solid #ffffff;
+  box-shadow: 0 2px 6px rgba(16, 29, 50, 0.25);
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fly-across,
+  .animate-cloud-drift,
+  .animate-cloud-drift-slow,
+  .animate-fade-in-up,
+  .animate-pulse-soft,
+  .animate-float-gentle {
+    animation: none !important;
+  }
+}
+
+/* Rich Birthday Present Celebration Animations */
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: 0.25;
+    transform: scale(0.8);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.25);
+  }
+}
+
+@keyframes balloonRise {
+  0% {
+    transform: translateY(108vh) translateX(0) rotate(-3deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.85;
+  }
+  50% {
+    transform: translateY(45vh) translateX(18px) rotate(3deg);
+  }
+  90% {
+    opacity: 0.75;
+  }
+  100% {
+    transform: translateY(-22vh) translateX(-14px) rotate(-2deg);
+    opacity: 0;
+  }
+}
+
+@keyframes giftHover {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  25% {
+    transform: translateY(-10px) rotate(-1.5deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(0deg);
+  }
+  75% {
+    transform: translateY(-11px) rotate(1.5deg);
+  }
+}
+
+@keyframes shimmerSweep {
+  0% {
+    transform: translateX(-120%) skewX(-18deg);
+  }
+  100% {
+    transform: translateX(220%) skewX(-18deg);
+  }
+}
+
+@keyframes confettiBurst {
+  0% {
+    transform: translateY(-16px) translateX(0) rotate(0deg);
+    opacity: 1;
+  }
+  80% {
+    opacity: 0.95;
+  }
+  100% {
+    transform: translateY(96vh) translateX(var(--drift, 40px)) rotate(720deg);
+    opacity: 0;
+  }
+}
+
+@keyframes unwrapPop {
+  0% {
+    opacity: 0;
+    transform: scale(0.92) translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.animate-twinkle {
+  animation: twinkle 3.2s ease-in-out infinite;
+}
+
+.animate-balloon-rise {
+  animation: balloonRise 18s ease-in-out infinite;
+}
+
+.animate-gift-hover {
+  animation: giftHover 4.2s ease-in-out infinite;
+}
+
+.animate-shimmer-sweep {
+  animation: shimmerSweep 2.8s ease-in-out infinite;
+}
+
+.animate-confetti-fall {
+  animation: confettiBurst 3.6s cubic-bezier(0.22, 0.61, 0.36, 1) forwards;
+}
+
+.animate-unwrap-pop {
+  animation: unwrapPop 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-twinkle,
+  .animate-balloon-rise,
+  .animate-gift-hover,
+  .animate-shimmer-sweep,
+  .animate-confetti-fall,
+  .animate-unwrap-pop {
+    animation: none !important;
+  }
+}
